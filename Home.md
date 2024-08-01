@@ -37,6 +37,7 @@ graph LR
 ```
 
 ## Comparison
+### ICPP vs Others
 |*|Source|Executable|Package|Memory Resident|Remote|
 |-|-|-|-|-|-|
 | **ICPP** | **C++** | **ARM64/X86_64** Object | **imod** for *.icpp | **iopad**/**icpp-gadget** | **icpp-server** |
